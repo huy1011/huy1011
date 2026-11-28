@@ -1,0 +1,17 @@
+{
+  "name": "huy1011",
+  "owner": { "name": "huy1011" },
+  "metadata": {
+    "description": "Plugins của huy1011 cho Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "graphify",
+      "source": "./plugins/graphify",
+      "description": "Biến codebase thành knowledge graph (Graphify) để Claude truy vấn bản đồ thay vì đọc lại hàng loạt file — tiết kiệm token.",
+      "version": "0.1.0",
+      "category": "development",
+      "keywords": ["graphify", "knowledge-graph", "mcp", "tokens", "codebase"]
+    }
+  ]
+}

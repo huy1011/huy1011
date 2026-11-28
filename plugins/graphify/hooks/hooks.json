@@ -1,0 +1,20 @@
+{
+  "description": "Keep the project's Graphify graph built and fresh (code-only, no LLM calls, runs in background).",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          { "type": "command", "command": "\"${CLAUDE_PLUGIN_ROOT}/scripts/ensure-graph.sh\" session-start", "timeout": 15 }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          { "type": "command", "command": "\"${CLAUDE_PLUGIN_ROOT}/scripts/ensure-graph.sh\" stop", "timeout": 10 }
+        ]
+      }
+    ]
+  }
+}

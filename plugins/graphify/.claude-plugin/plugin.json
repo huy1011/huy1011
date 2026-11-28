@@ -1,0 +1,9 @@
+{
+  "name": "graphify",
+  "version": "0.1.0",
+  "description": "Graphify knowledge graph for Claude Code: auto-builds a local, LLM-free code graph per project and exposes it over MCP so Claude queries the map instead of re-reading files.",
+  "author": { "name": "huy1011" },
+  "homepage": "https://github.com/Graphify-Labs/graphify",
+  "license": "Apache-2.0",
+  "keywords": ["graphify", "knowledge-graph", "mcp", "context", "tokens"]
+}
